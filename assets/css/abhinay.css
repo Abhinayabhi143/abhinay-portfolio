@@ -449,3 +449,8 @@ header.header-three .header-three-button a{padding:.8rem 1.6rem!important;border
 
 /* Project details title font */
 .ab-pdetail .ab-pd-title{font-family:'Inter','Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(1.5rem,2.8vw,2.2rem);letter-spacing:-.02em;line-height:1.15}
+
+/* Chip settle guard: chips always rest at normal size and position */
+#expertise .ab-tag:not(:hover),
+.ab-pbody .ab-tag:not(:hover),
+.ab-pdetail .ab-tag:not(:hover){transform:none!important;opacity:1!important}
