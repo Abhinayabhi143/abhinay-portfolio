@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0a1a33"/><stop offset="1" stop-color="#1a0f33"/></linearGradient>
+<pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity=".05"/></pattern>
+</defs>
+<style>
+.p{animation:pulse 2s ease-in-out infinite}
+.r{transform-box:fill-box;transform-origin:center;animation:ring 2.4s ease-out infinite}
+.d{stroke-dasharray:8 6;animation:dash 6s linear infinite}
+@keyframes pulse{50%{opacity:.35}}
+@keyframes ring{from{transform:scale(.6);opacity:.9}to{transform:scale(2.6);opacity:0}}
+@keyframes dash{to{stroke-dashoffset:-56}}
+</style>
+<rect width="640" height="360" fill="url(#bg)"/>
+<rect width="640" height="360" fill="url(#grid)"/>
+<path d="M60 310H600M60 310V40" stroke="#ffffff" stroke-opacity=".3" fill="none"/>
+<circle cx="264" cy="279" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="397" cy="209" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="256" cy="262" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="100" cy="286" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="485" cy="278" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="296" cy="284" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="294" cy="214" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="503" cy="239" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="466" cy="234" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="496" cy="207" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="439" cy="253" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="164" cy="246" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="265" cy="207" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="537" cy="207" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="311" cy="266" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="450" cy="230" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="134" cy="219" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="122" cy="211" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="478" cy="218" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="340" cy="284" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="502" cy="261" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="140" cy="211" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="367" cy="287" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="425" cy="253" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="479" cy="217" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="187" cy="279" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="419" cy="283" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="366" cy="275" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="414" cy="221" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="400" cy="234" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="427" cy="206" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="307" cy="216" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="120" cy="218" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="474" cy="229" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="92" cy="274" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="355" cy="261" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="461" cy="284" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="150" cy="212" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="292" cy="214" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="503" cy="241" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="229" cy="238" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="173" cy="233" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="318" cy="281" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="363" cy="222" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="352" cy="228" r="4" fill="#007AFF" fill-opacity=".75"/><circle cx="258" cy="260" r="4" fill="#007AFF" fill-opacity=".75"/>
+<path class="d" d="M60 190C220 172 420 206 600 184" stroke="#8B5CF6" stroke-width="2" fill="none"/>
+<g fill="#8B5CF6">
+<circle class="p" cx="170" cy="90" r="6"/><circle class="r" cx="170" cy="90" r="6" fill="none" stroke="#8B5CF6" stroke-width="2"/>
+<circle class="p" cx="310" cy="128" r="6"/><circle class="r" cx="310" cy="128" r="6" fill="none" stroke="#8B5CF6" stroke-width="2"/>
+<circle class="p" cx="440" cy="76" r="6"/><circle class="r" cx="440" cy="76" r="6" fill="none" stroke="#8B5CF6" stroke-width="2"/>
+<circle class="p" cx="520" cy="140" r="6"/>
+<circle class="p" cx="240" cy="62" r="6"/>
+</g>
+<text x="184" y="86" fill="#8B5CF6" font-family="monospace" font-size="12">FLAGGED</text>
+<text x="70" y="336" fill="#ffffff" fill-opacity=".55" font-family="monospace" font-size="11">TRANSACTIONS</text>
+<text x="470" y="336" fill="#ffffff" fill-opacity=".55" font-family="monospace" font-size="11">CLASSIFICATION</text>
+</svg>
